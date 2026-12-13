@@ -11,7 +11,7 @@ carry to another device.
 
 - `index.html` — the page.
 - `main.js` — the built app, including the question data.
-- `main.css`, `assets/` — styling and fonts.
+- `main.css` — styling. It uses system fonts only; no font files are bundled.
 - `bridge.js` — a small adapter that lets the app run on plain static hosting: it keeps saved
   state in this browser's localStorage and mirrors the current page into the URL hash.
 

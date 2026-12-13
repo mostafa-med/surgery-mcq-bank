@@ -124,8 +124,7 @@ html {
   -moz-tab-size: 4;
   -o-tab-size: 4;
   tab-size: 4;
-  font-family:
-    GT America,
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
@@ -387,8 +386,7 @@ html {
 body {
   background-color: hsl(var(--background));
   color: var(--text-primary);
-  font-family:
-    GT America,
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,
     -apple-system,
     BlinkMacSystemFont,
     system-ui,
@@ -589,8 +587,7 @@ body {
   padding-bottom: .5rem;
 }
 .font-text {
-  font-family:
-    KMR Melange Grotesk,
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,
     -apple-system,
     Helvetica Neue,
     Arial,
@@ -744,96 +741,6 @@ body {
 .draggable-region {
   display: none;
 }
-@font-face {
-  font-family: GT America;
-  src: url("assets/2L3TNOC4.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: GT America;
-  src: url("assets/GWBPHQBQ.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: GT America;
-  src: url("assets/6HBTCF3E.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Season Mix;
-  src: url("assets/7UAGB34N.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "ss03", "ss06";
-}
-@font-face {
-  font-family: Season Mix;
-  src: url("assets/ZITNQAWX.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "ss03", "ss06";
-}
-@font-face {
-  font-family: Aime;
-  src: url("assets/RK4X2PXO.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Aime;
-  src: url("assets/E34RMFMI.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: Aime;
-  src: url("assets/DCUCO6EG.woff2") format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: KMR Melange Grotesk;
-  src: url("assets/WM77GZQE.ttf") format("truetype");
-  font-weight: 350;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "pnum";
-}
-@font-face {
-  font-family: KMR Melange Grotesk;
-  src: url("assets/EDUFJISK.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "pnum";
-}
-@font-face {
-  font-family: KMR Melange Grotesk;
-  src: url("assets/ESVYJHOG.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "pnum";
-}
-@font-face {
-  font-family: KMR Melange Grotesk;
-  src: url("assets/PQNVRRKH.otf") format("opentype");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-  font-feature-settings: "pnum";
-}
 :root {
   --ds-terracotta:#c95f5b;
   --ds-orange:#e36d42;
@@ -897,8 +804,8 @@ body {
   --ds-elevation-3:0 11px 24px rgba(77,53,51,.13),0 44px 45px rgba(77,53,51,.111),0 99px 62px rgba(77,53,51,.065),0 176px 73px rgba(77,53,51,.019),0 275px 77px rgba(77,53,51,0);
   --ds-lift:var(--ds-elevation-0);
   --ds-shadow-modal:var(--ds-elevation-3);
-  --ds-font-display:"Aime",Georgia,serif;
-  --ds-font-text:"KMR Melange Grotesk",-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --ds-font-display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --ds-font-text:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 .font-serif {
   font-feature-settings: "ss03", "ss06";
@@ -1063,13 +970,6 @@ body {
 }
 .dark .hover\:text-black:hover {
   color: hsl(var(--foreground));
-}
-@font-face {
-  font-family: Aime;
-  src: url("assets/KZYIEKM3.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
 }
 .ds-top-fade:before {
   content: "";
