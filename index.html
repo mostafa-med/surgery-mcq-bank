@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Surgery practice and review</title>
+    <link rel="stylesheet" href="./main.css" />
+    <style>
+      html,
+      body {
+        background: #f4efec;
+        margin: 0;
+      }
+      /* The hosted copy of this page renders inside a frame that grows with its
+         content. Served on its own, the page is the scroller. */
+      html,
+      body,
+      #root {
+        position: static !important;
+        height: auto !important;
+        overflow: visible !important;
+        overflow-x: clip !important;
+        overscroll-behavior: auto !important;
+      }
+      html[data-instinct-modal-viewport] dialog:modal {
+        position: fixed !important;
+        top: var(--instinct-modal-top) !important;
+        bottom: var(--instinct-modal-bottom) !important;
+        max-height: var(--instinct-modal-height) !important;
+        margin-top: auto !important;
+        margin-bottom: auto !important;
+      }
+      html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal,
+      html[data-instinct-modal-ack][data-instinct-modal-pending] dialog:modal::backdrop {
+        opacity: 0 !important;
+        pointer-events: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./bridge.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
