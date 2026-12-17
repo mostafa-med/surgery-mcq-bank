@@ -13285,27 +13285,27 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         id: "em.1",
         subject: "emergency",
         title: "Acute appendicitis",
-        count: 40,
+        count: 39,
         from: 1,
-        to: 40,
+        to: 39,
         ready: 1
       },
       {
         id: "em.2",
         subject: "emergency",
         title: "Acute pancreatitis",
-        count: 25,
-        from: 41,
-        to: 65,
+        count: 24,
+        from: 40,
+        to: 63,
         ready: 1
       },
       {
         id: "em.3",
         subject: "emergency",
         title: "Intestinal obstruction",
-        count: 39,
-        from: 66,
-        to: 104,
+        count: 38,
+        from: 64,
+        to: 101,
         ready: 1
       },
       {
@@ -13313,8 +13313,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Acute intestinal ischaemia",
         count: 19,
-        from: 105,
-        to: 123,
+        from: 102,
+        to: 120,
         ready: 1
       },
       {
@@ -13322,8 +13322,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Peptic ulcer",
         count: 16,
-        from: 124,
-        to: 139,
+        from: 121,
+        to: 136,
         ready: 1
       },
       {
@@ -13331,8 +13331,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Shock",
         count: 25,
-        from: 140,
-        to: 164,
+        from: 137,
+        to: 161,
         ready: 1
       },
       {
@@ -13340,8 +13340,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Trauma and haemorrhage",
         count: 20,
-        from: 165,
-        to: 184,
+        from: 162,
+        to: 181,
         ready: 1
       },
       {
@@ -13349,8 +13349,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Hernia",
         count: 4,
-        from: 185,
-        to: 188,
+        from: 182,
+        to: 185,
         ready: 1
       },
       {
@@ -13358,8 +13358,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         title: "Biliary and acute abdomen",
         count: 6,
-        from: 189,
-        to: 194,
+        from: 186,
+        to: 191,
         ready: 1
       }
     ],
@@ -45601,7 +45601,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         s: "em.1",
         g: "",
         src: "Yanal answered MCQs",
-        stem: "All of the following may cause a right iliac fossa mass that is palpable on abdominal examination, 47 except:",
+        stem: "All of the following may cause a right iliac fossa mass that is palpable on abdominal examination, except:",
         o: [
           "Mucocele",
           "Ulcerative colitis",
@@ -45813,25 +45813,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         subject: "emergency",
         s: "em.1",
         g: "",
-        src: "",
-        stem: "One of the following is strongly against the diagnosis of acute appendicitis:",
-        o: [
-          "Vomiting preceded the pain",
-          "The point of maximum tenderness is higher than McBurney point",
-          "No abdominal rigidity",
-          "Normal white cell count",
-          "Normal ultrasound examination"
-        ],
-        a: null,
-        bank_a: null,
-        audit_status: "unscored",
-        review_note: "No key was printed in his files for this question."
-      },
-      {
-        n: 40,
-        subject: "emergency",
-        s: "em.1",
-        g: "",
         src: "Written case",
         stem: "A 24 year old man has 14 hours of abdominal pain that began around the umbilicus and settled in the right iliac fossa. He has vomited twice and has no appetite. Temperature 37.9, pulse 96. There is tenderness and guarding at McBurney point with rebound. White cell count 14,000.",
         o: [
@@ -45855,7 +45836,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute appendicitis."
       },
       {
-        n: 41,
+        n: 40,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -45882,7 +45863,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Gallstones, alcohol and trauma, with hypercalcaemia, hyperlipidaemia, ERCP and drugs behind them."
       },
       {
-        n: 42,
+        n: 41,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -45909,7 +45890,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Atherosclerosis."
       },
       {
-        n: 43,
+        n: 42,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -45936,7 +45917,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Liver failure. Shock, ARDS, renal failure, ileus and tetany are."
       },
       {
-        n: 44,
+        n: 43,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -45963,7 +45944,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Shock, renal failure, pancreatic pseudocyst, with ARDS, ileus and hypocalcaemia."
       },
       {
-        n: 45,
+        n: 44,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -45990,7 +45971,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A perforated peptic ulcer."
       },
       {
-        n: 46,
+        n: 45,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46017,7 +45998,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute sigmoid diverticulitis."
       },
       {
-        n: 47,
+        n: 46,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46044,7 +46025,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Amylase, lipase, arterial blood gases, with calcium, glucose and liver tests."
       },
       {
-        n: 48,
+        n: 47,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46071,7 +46052,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Contrast-enhanced CT, after the first 48 to 72 hours."
       },
       {
-        n: 49,
+        n: 48,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46098,7 +46079,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "On the plain abdominal film: a distended transverse colon stopping at the splenic flexure."
       },
       {
-        n: 50,
+        n: 49,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46125,7 +46106,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Ranson. (Alvarado: appendicitis; Child-Pugh: liver; Wells: thromboembolism.)"
       },
       {
-        n: 51,
+        n: 50,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46152,7 +46133,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Analgesia, respiratory support, fluid and electrolyte replacement, nil by mouth with nasogastric suction."
       },
       {
-        n: 52,
+        n: 51,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46179,7 +46160,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Enzyme replacement."
       },
       {
-        n: 53,
+        n: 52,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46206,7 +46187,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Mild acute pancreatitis."
       },
       {
-        n: 54,
+        n: 53,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46235,7 +46216,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Hypokalaemia. (Hypercalcaemia, hyperlipidaemia, stones and thiazides are.)"
       },
       {
-        n: 55,
+        n: 54,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46262,7 +46243,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Hypoglycaemia is not; hyperglycaemia is."
       },
       {
-        n: 56,
+        n: 55,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46291,7 +46272,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute pancreatitis."
       },
       {
-        n: 57,
+        n: 56,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46320,7 +46301,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Biliary stones, about 50%."
       },
       {
-        n: 58,
+        n: 57,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46347,34 +46328,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Broad-spectrum antibiotics for every case regardless of severity."
       },
       {
-        n: 59,
-        subject: "emergency",
-        s: "em.2",
-        g: "",
-        src: "13th exam paper",
-        stem: "Complications of acute pancreatitis include:",
-        o: [
-          "Pancreatic pseudocyst",
-          "Multiple organ failure",
-          "Hypocalcaemia",
-          "All of the above"
-        ],
-        a: 3,
-        bank_a: 3,
-        audit_status: "scored",
-        why: "A pseudocyst is a local complication, multiple organ failure is a systemic one, and hypocalcaemia is a marker of severe disease.",
-        d: [
-          "A pseudocyst is one of them.",
-          "Multiple organ failure is one of them.",
-          "Hypocalcaemia is one of them, and it marks severity.",
-          null
-        ],
-        ref: "Department book, acute pancreatitis",
-        card_front: "Name local and systemic complications of acute pancreatitis.",
-        card_back: "Pseudocyst locally; multiple organ failure and hypocalcaemia systemically."
-      },
-      {
-        n: 60,
+        n: 58,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46401,7 +46355,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "All three."
       },
       {
-        n: 61,
+        n: 59,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46428,7 +46382,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cullen sign, periumbilical bruising."
       },
       {
-        n: 62,
+        n: 60,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46455,7 +46409,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Severe necrotising pancreatitis, pancreatic abscess, pancreatic pseudocyst."
       },
       {
-        n: 63,
+        n: 61,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46474,7 +46428,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 64,
+        n: 62,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46501,7 +46455,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute pancreatitis."
       },
       {
-        n: 65,
+        n: 63,
         subject: "emergency",
         s: "em.2",
         g: "",
@@ -46528,7 +46482,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Contrast-enhanced CT, after 72 hours."
       },
       {
-        n: 66,
+        n: 64,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46555,7 +46509,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Paralytic ileus: patent lumen, no propulsion."
       },
       {
-        n: 67,
+        n: 65,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46582,7 +46536,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Paralytic ileus."
       },
       {
-        n: 68,
+        n: 66,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46609,7 +46563,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Adhesions, tumour, faecal impaction, volvulus, stricture, hernia."
       },
       {
-        n: 69,
+        n: 67,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46636,7 +46590,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A simple intestinal tumour. Volvulus, intussusception and vascular occlusion do."
       },
       {
-        n: 70,
+        n: 68,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46663,7 +46617,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Colicky pain, vomiting, distension, absolute constipation."
       },
       {
-        n: 71,
+        n: 69,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46690,7 +46644,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Effortless vomiting, which belongs to ileus."
       },
       {
-        n: 72,
+        n: 70,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46717,7 +46671,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "MRI."
       },
       {
-        n: 73,
+        n: 71,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46744,7 +46698,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Abdominal ultrasound."
       },
       {
-        n: 74,
+        n: 72,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46771,12 +46725,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Distended loops, the level through the transition point, the cause, and signs of strangulation."
       },
       {
-        n: 75,
+        n: 73,
         subject: "emergency",
         s: "em.3",
         g: "",
         src: "Yanal answered MCQs",
-        stem: "Signs of strangulated intestinal obstruction in CT abdomen and pelvis with oral and IV contrast 44 include the following except:",
+        stem: "Signs of strangulated intestinal obstruction in CT abdomen and pelvis with oral and IV contrast include the following except:",
         o: [
           "Non enhancing bowel",
           "Mural thickening",
@@ -46798,7 +46752,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Colonic diverticula."
       },
       {
-        n: 76,
+        n: 74,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46825,7 +46779,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Infantile intussusception, under screening."
       },
       {
-        n: 77,
+        n: 75,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46852,7 +46806,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Sigmoid volvulus, by detorsion and a flatus tube."
       },
       {
-        n: 78,
+        n: 76,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46879,7 +46833,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Fluids and electrolytes, nasogastric decompression, urinary catheter."
       },
       {
-        n: 79,
+        n: 77,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46906,7 +46860,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Adhesive obstruction, and extensive malignant deposits."
       },
       {
-        n: 80,
+        n: 78,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46933,7 +46887,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Adhesions, about 65%."
       },
       {
-        n: 81,
+        n: 79,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46960,7 +46914,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A previous abdominal operation."
       },
       {
-        n: 82,
+        n: 80,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -46987,7 +46941,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Drip and suck, with operation if it fails or strangulation appears."
       },
       {
-        n: 83,
+        n: 81,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47014,7 +46968,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The sigmoid colon."
       },
       {
-        n: 84,
+        n: 82,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47041,7 +46995,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Sigmoid, caecum, and rarely the stomach."
       },
       {
-        n: 85,
+        n: 83,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47068,7 +47022,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Sigmoid cancer."
       },
       {
-        n: 86,
+        n: 84,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47095,7 +47049,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Inner tube of a car tyre, coffee bean, omega."
       },
       {
-        n: 87,
+        n: 85,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47122,7 +47076,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The sentinel loop, which is pancreatitis."
       },
       {
-        n: 88,
+        n: 86,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47151,7 +47105,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Postoperative, hypokalaemia, sepsis, uraemia."
       },
       {
-        n: 89,
+        n: 87,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47178,7 +47132,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A major abdominal operation."
       },
       {
-        n: 90,
+        n: 88,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47205,7 +47159,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Hernia, which is mechanical."
       },
       {
-        n: 91,
+        n: 89,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47232,7 +47186,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Diarrhoea."
       },
       {
-        n: 92,
+        n: 90,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47261,7 +47215,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Faecal impaction, which is mechanical."
       },
       {
-        n: 93,
+        n: 91,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47290,7 +47244,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Vomiting, which is cardinal in obstruction itself."
       },
       {
-        n: 94,
+        n: 92,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47317,7 +47271,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Effortless vomiting."
       },
       {
-        n: 95,
+        n: 93,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47344,7 +47298,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Sigmoid, caecum, stomach."
       },
       {
-        n: 96,
+        n: 94,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47371,7 +47325,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Volvulus, usually sigmoid."
       },
       {
-        n: 97,
+        n: 95,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47398,7 +47352,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Good surgical technique, which limits them."
       },
       {
-        n: 98,
+        n: 96,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47416,7 +47370,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 99,
+        n: 97,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47434,7 +47388,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 100,
+        n: 98,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47452,7 +47406,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 101,
+        n: 99,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47471,25 +47425,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 102,
-        subject: "emergency",
-        s: "em.3",
-        g: "",
-        src: "",
-        stem: "All of the following cause dehydration and electrolyte loss in intestinal obstruction except:",
-        o: [
-          "Reduced oral intake",
-          "Defective intestinal absorption",
-          "Vomiting",
-          "Diarrhoea"
-        ],
-        a: null,
-        bank_a: null,
-        audit_status: "unscored",
-        review_note: "No key was printed in his files for this question."
-      },
-      {
-        n: 103,
+        n: 100,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47516,7 +47452,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Adhesive small bowel obstruction."
       },
       {
-        n: 104,
+        n: 101,
         subject: "emergency",
         s: "em.3",
         g: "",
@@ -47543,7 +47479,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Strangulated inguinal hernia."
       },
       {
-        n: 105,
+        n: 102,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47570,7 +47506,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The superior mesenteric vessels."
       },
       {
-        n: 106,
+        n: 103,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47597,7 +47533,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Mesenteric arterial embolism, about 50%."
       },
       {
-        n: 107,
+        n: 104,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47624,7 +47560,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Mesenteric arterial thrombosis."
       },
       {
-        n: 108,
+        n: 105,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47651,7 +47587,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Portal hypertension, hypercoagulable states, intra-abdominal sepsis."
       },
       {
-        n: 109,
+        n: 106,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47678,7 +47614,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Infective endocarditis, which causes arterial embolism."
       },
       {
-        n: 110,
+        n: 107,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47705,7 +47641,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The mucosa, within about three hours."
       },
       {
-        n: 111,
+        n: 108,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47732,7 +47668,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Severe pain out of proportion to signs, vomiting, bleeding per rectum."
       },
       {
-        n: 112,
+        n: 109,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47759,7 +47695,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Severe abdominal tenderness."
       },
       {
-        n: 113,
+        n: 110,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47786,7 +47722,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute appendicitis."
       },
       {
-        n: 114,
+        n: 111,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47815,7 +47751,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Pancreatitis, aortic dissection, strangulated obstruction, cholecystitis."
       },
       {
-        n: 115,
+        n: 112,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47842,7 +47778,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Serum lipase."
       },
       {
-        n: 116,
+        n: 113,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47869,7 +47805,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Embolectomy for embolism, bypass for thrombosis, anticoagulation for venous thrombosis."
       },
       {
-        n: 117,
+        n: 114,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47896,7 +47832,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Laparotomy and resection, with a second look at 24 hours."
       },
       {
-        n: 118,
+        n: 115,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47923,7 +47859,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "CT mesenteric angiography."
       },
       {
-        n: 119,
+        n: 116,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47950,7 +47886,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "That the commonest cause is arterial thrombosis; it is embolism."
       },
       {
-        n: 120,
+        n: 117,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -47977,7 +47913,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The mucosa is the first layer affected."
       },
       {
-        n: 121,
+        n: 118,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -48004,7 +47940,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Pink colour, visible peristalsis, intact mesenteric pulsations."
       },
       {
-        n: 122,
+        n: 119,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -48033,7 +47969,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Atrial fibrillation, mural thrombus, endocarditis, aortic plaque."
       },
       {
-        n: 123,
+        n: 120,
         subject: "emergency",
         s: "em.4",
         g: "",
@@ -48060,7 +47996,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute mesenteric ischaemia."
       },
       {
-        n: 124,
+        n: 121,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48087,7 +48023,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Perforates anteriorly, bleeds posteriorly."
       },
       {
-        n: 125,
+        n: 122,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48114,7 +48050,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Closure over an omental patch."
       },
       {
-        n: 126,
+        n: 123,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48141,7 +48077,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Air under the diaphragm, in about 70%."
       },
       {
-        n: 127,
+        n: 124,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48168,7 +48104,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Yes, it is common; saying otherwise is the incorrect statement."
       },
       {
-        n: 128,
+        n: 125,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48195,7 +48131,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Gas under the diaphragm, from a perforated viscus."
       },
       {
-        n: 129,
+        n: 126,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48222,7 +48158,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute cystitis."
       },
       {
-        n: 130,
+        n: 127,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48249,7 +48185,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Yes: it keeps the stomach empty and limits the leak."
       },
       {
-        n: 131,
+        n: 128,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48278,7 +48214,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "No, in about 70%; a normal film does not exclude it."
       },
       {
-        n: 132,
+        n: 129,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48307,7 +48243,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The gastroduodenal artery."
       },
       {
-        n: 133,
+        n: 130,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48334,7 +48270,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The first part of the duodenum."
       },
       {
-        n: 134,
+        n: 131,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48361,7 +48297,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Anterior wall of the duodenal bulb."
       },
       {
-        n: 135,
+        n: 132,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48388,7 +48324,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Air under the diaphragm."
       },
       {
-        n: 136,
+        n: 133,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48415,7 +48351,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Preoperative DVT prophylaxis, though it is not wrong in practice."
       },
       {
-        n: 137,
+        n: 134,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48442,7 +48378,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "That the chest film has no role; it shows the free air."
       },
       {
-        n: 138,
+        n: 135,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48455,7 +48391,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 139,
+        n: 136,
         subject: "emergency",
         s: "em.5",
         g: "",
@@ -48482,7 +48418,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Perforated peptic ulcer."
       },
       {
-        n: 140,
+        n: 137,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48509,7 +48445,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Inefficient myocardial function."
       },
       {
-        n: 141,
+        n: 138,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48536,7 +48472,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute adrenal failure, which is distributive."
       },
       {
-        n: 142,
+        n: 139,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48563,7 +48499,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "It falls, as blood is diverted to heart and brain."
       },
       {
-        n: 143,
+        n: 140,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48590,7 +48526,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Lactated Ringer solution."
       },
       {
-        n: 144,
+        n: 141,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48617,7 +48553,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "It falls, from loss of sympathetic tone."
       },
       {
-        n: 145,
+        n: 142,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48644,7 +48580,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Peritonitis and burns."
       },
       {
-        n: 146,
+        n: 143,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48671,17 +48607,17 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "30 to 40%, about 1.5 to 2 litres."
       },
       {
-        n: 147,
+        n: 144,
         subject: "emergency",
         s: "em.6",
         g: "",
         src: "Yanal answered MCQs",
         stem: "Rapid loss of 25% of blood will cause:",
         o: [
-          "Decreased ADH level",
+          "Loss of 1.5-2 litres of blood",
           "Produces hyperkalemia",
           "Activate renin angiotensin system",
-          "Inhibit thirst sensation"
+          "Respiratory rate below 20/minute"
         ],
         a: 2,
         bank_a: 2,
@@ -48698,7 +48634,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "The renin-angiotensin system."
       },
       {
-        n: 148,
+        n: 145,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48725,7 +48661,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Polyuria; oliguria is the rule."
       },
       {
-        n: 149,
+        n: 146,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48752,7 +48688,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cold clammy skin."
       },
       {
-        n: 150,
+        n: 147,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48779,7 +48715,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "When the vital signs fail to improve despite adequate fluids."
       },
       {
-        n: 151,
+        n: 148,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48806,7 +48742,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Delaying control of the septic focus."
       },
       {
-        n: 152,
+        n: 149,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48833,7 +48769,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Respiratory rate 22 or more, altered mentation, systolic 100 or less."
       },
       {
-        n: 153,
+        n: 150,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48860,7 +48796,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "It rises, as compensation."
       },
       {
-        n: 154,
+        n: 151,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48887,7 +48823,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Antibiotics."
       },
       {
-        n: 155,
+        n: 152,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48914,7 +48850,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Neurogenic shock."
       },
       {
-        n: 156,
+        n: 153,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48943,7 +48879,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Septic shock."
       },
       {
-        n: 157,
+        n: 154,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48972,7 +48908,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cardiogenic, and obstructive."
       },
       {
-        n: 158,
+        n: 155,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -48999,7 +48935,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Waiting for the septic focus to heal spontaneously."
       },
       {
-        n: 159,
+        n: 156,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49026,7 +48962,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Hypocalcaemia, allergy, infection, with febrile and haemolytic reactions."
       },
       {
-        n: 160,
+        n: 157,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49053,7 +48989,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "That metabolic alkalosis occurs; it is acidosis."
       },
       {
-        n: 161,
+        n: 158,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49080,7 +49016,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Anaerobic metabolism and metabolic acidosis."
       },
       {
-        n: 162,
+        n: 159,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49093,7 +49029,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 163,
+        n: 160,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49120,7 +49056,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Class III haemorrhagic shock."
       },
       {
-        n: 164,
+        n: 161,
         subject: "emergency",
         s: "em.6",
         g: "",
@@ -49147,12 +49083,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Coagulopathy and hypocalcaemia."
       },
       {
-        n: 165,
+        n: 162,
         subject: "emergency",
         s: "em.7",
         g: "",
         src: "Yanal answered MCQs",
-        stem: "Which of the following is not immediatly life-threatening injuries?",
+        stem: "Which of the following is not immediately life-threatening injuries?",
         o: [
           "Tension pneumothorax",
           "Flail chest",
@@ -49174,7 +49110,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Liver injury, which bleeds but does not kill in minutes."
       },
       {
-        n: 166,
+        n: 163,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49201,7 +49137,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Jaw thrust, with the neck held in line."
       },
       {
-        n: 167,
+        n: 164,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49209,7 +49145,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         stem: "In trauma, which of the following statements are true?",
         o: [
           "It is the third most common cause of death overall",
-          "It is the leading cause of death and disabifity below years of age",
+          "It is the leading cause of death and disability below 40 years of age",
           "High velocity penetrating injuries include bullets fired by pistols",
           "Sepsis is one of the important causes of early deaths"
         ],
@@ -49228,7 +49164,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Below 40 years."
       },
       {
-        n: 168,
+        n: 165,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49257,7 +49193,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Extradural haematoma."
       },
       {
-        n: 169,
+        n: 166,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49284,7 +49220,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Profound hypovolaemia despite resuscitation."
       },
       {
-        n: 170,
+        n: 167,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49311,7 +49247,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cardiac tamponade."
       },
       {
-        n: 171,
+        n: 168,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49340,7 +49276,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Needle decompression in the second intercostal space."
       },
       {
-        n: 172,
+        n: 169,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49369,7 +49305,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Wide-bore intravenous access and fluids."
       },
       {
-        n: 173,
+        n: 170,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49396,7 +49332,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A slipped ligature or a dislodged clot, not infection."
       },
       {
-        n: 174,
+        n: 171,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49425,7 +49361,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Tension pneumothorax."
       },
       {
-        n: 175,
+        n: 172,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49452,7 +49388,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cardiac tamponade."
       },
       {
-        n: 176,
+        n: 173,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49479,7 +49415,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Suturing visible wounds."
       },
       {
-        n: 177,
+        n: 174,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49506,7 +49442,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Leave it in place and remove it in theatre."
       },
       {
-        n: 178,
+        n: 175,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49533,7 +49469,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Hypercalcaemia; transfusion lowers calcium."
       },
       {
-        n: 179,
+        n: 176,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49560,7 +49496,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "CT brain, which comes in the secondary survey."
       },
       {
-        n: 180,
+        n: 177,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49587,7 +49523,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Machinery accidents, where the force is regional."
       },
       {
-        n: 181,
+        n: 178,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49605,7 +49541,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 182,
+        n: 179,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49623,7 +49559,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 183,
+        n: 180,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49641,7 +49577,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         review_note: "No key was printed in his files for this question."
       },
       {
-        n: 184,
+        n: 181,
         subject: "emergency",
         s: "em.7",
         g: "",
@@ -49668,7 +49604,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Cardiac tamponade."
       },
       {
-        n: 185,
+        n: 182,
         subject: "emergency",
         s: "em.8",
         g: "",
@@ -49695,7 +49631,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Femoral. Inguinal is the commonest overall; direct seldom strangulates."
       },
       {
-        n: 186,
+        n: 183,
         subject: "emergency",
         s: "em.8",
         g: "",
@@ -49722,7 +49658,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Strangulation."
       },
       {
-        n: 187,
+        n: 184,
         subject: "emergency",
         s: "em.8",
         g: "",
@@ -49749,7 +49685,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Direct inguinal hernia, with its wide neck."
       },
       {
-        n: 188,
+        n: 185,
         subject: "emergency",
         s: "em.8",
         g: "",
@@ -49759,7 +49695,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           "Vomiting",
           "Abdominal distension",
           "Tense and tender hernial swelling",
-          "Irreducibility of the hernial contents Biliary Emergencies questions"
+          "Irreducibility of the hernial contents"
         ],
         a: 2,
         bank_a: 2,
@@ -49776,7 +49712,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "A tense and tender hernial swelling."
       },
       {
-        n: 189,
+        n: 186,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -49805,7 +49741,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Perforation of the gall bladder."
       },
       {
-        n: 190,
+        n: 187,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -49834,7 +49770,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Abdominal ultrasound."
       },
       {
-        n: 191,
+        n: 188,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -49861,7 +49797,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Yes, with abdominal pain; check glucose and ketones."
       },
       {
-        n: 192,
+        n: 189,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -49870,7 +49806,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         o: [
           "Common at any age",
           "Only surgical",
-          "Acute appendicities is a cause",
+          "Acute appendicitis is a cause",
           "DKA is a cause"
         ],
         a: 1,
@@ -49888,7 +49824,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "No: DKA, pneumonia and infarction present the same way."
       },
       {
-        n: 193,
+        n: 190,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -49915,7 +49851,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         card_back: "Acute cholecystitis."
       },
       {
-        n: 194,
+        n: 191,
         subject: "emergency",
         s: "em.9",
         g: "",
@@ -50499,7 +50435,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             " are available for scored practice. The source is ",
             subject.source,
             ". ",
-            EXPLAINED === READY.length ? "Scored questions have full reasoning and concept flashcards." : "This subject has audited answers and available audit notes; full reasoning and concept flashcards are not yet available for every question. Missed items can still be reviewed."
+            EXPLAINED === READY.length ? "Scored questions have full reasoning and concept flashcards." : EXPLAINED / READY.length >= 0.95 ? `Scored questions have full reasoning and concept flashcards, except ${READY.length - EXPLAINED} that ${READY.length - EXPLAINED === 1 ? "shows" : "show"} the audited answer only. Missed items can still be reviewed.` : "This subject has audited answers and available audit notes; full reasoning and concept flashcards are not yet available for every question. Missed items can still be reviewed."
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Wo, { items: [
             "A dagger marks an answer derived when the original question source did not supply a clear key.",
